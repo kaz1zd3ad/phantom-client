@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "phantomclient",
+  "version": "${version}",
+  "name": "Phantom Client",
+  "description": "A custom Minecraft PvP and performance client.",
+  "authors": ["kaz1zd3ad"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.phantom.client.PhantomClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
